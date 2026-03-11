@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<title>Marcelo Cassiano</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<h1>Olá! Eu sou o Marcelo</h1>
+
+<div class="container">
+
+<img id="minhaFoto" src="foto1.jpg" alt="Minha foto">
+
+<p>
+Meu nome é Marcelo Cassiano. Sou estudante e trabalho com tecnologia,
+principalmente com sistemas e programação.
+</p>
+
+<p>
+Gosto muito de esportes como futebol, basquete e futebol americano.
+Também gosto de academia, jogar no computador e ouvir música sertaneja.
+</p>
+
+<p>
+Atualmente estou aprendendo mais sobre desenvolvimento web e programação.
+</p>
+
+</div>
+
+<!-- área secreta -->
+<div class="area-secreta">
+    Passe o mouse aqui...
+    <button id="botaoSecreto" onclick="botaoMisterioso()">Clique aqui</button>
+</div>
+
+<img id="bola" src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Soccerball.svg">
+
+<script>
+
+function botaoMisterioso(){
+
+document.getElementById("minhaFoto").src = "foto2.jpg";
+
+document.body.classList.toggle("tema-misterioso");
+
+alert("Modo misterioso ativado 👀");
+
+}
+
+/* física da bola */
+
+let bola = document.getElementById("bola");
+
+let x = 100;
+let y = 0;
+
+let velocidadeX = 2;
+let velocidadeY = 0;
+
+let gravidade = 0.4;
+let quique = 0.8;
+
+function moverBola(){
+
+velocidadeY += gravidade;
+
+x += velocidadeX;
+y += velocidadeY;
+
+let larguraTela = window.innerWidth;
+let alturaTela = window.innerHeight;
+
+if(x > larguraTela - 60 || x < 0){
+velocidadeX *= -1;
+}
+
+if(y > alturaTela - 60){
+
+y = alturaTela - 60;
+velocidadeY *= -quique;
+
+}
+
+bola.style.left = x + "px";
+bola.style.top = y + "px";
+
+}
+
+setInterval(moverBola,20);
+
+</script>
+
+</body>
+</html>

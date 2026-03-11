@@ -1,0 +1,95 @@
+body{
+
+background: linear-gradient(135deg,#dbeafe,#f0f9ff);
+font-family: 'Poppins', sans-serif;
+margin:40px;
+
+}
+
+h1{
+color:#003366;
+}
+
+.container{
+max-width:800px;
+}
+
+img{
+width:200px;
+float:right;
+margin-left:20px;
+border-radius:20px;
+border:3px solid #003366;
+}
+
+p{
+font-size:18px;
+line-height:1.5;
+}
+
+/* botão escondido */
+
+.area-secreta{
+
+margin-top:30px;
+width:200px;
+padding:10px;
+border:2px dashed #003366;
+
+}
+
+#botaoSecreto{
+
+opacity:0;
+margin-top:10px;
+padding:10px 20px;
+background:#003366;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+transition:0.4s;
+
+}
+
+/* aparece quando passa o mouse */
+
+.area-secreta:hover #botaoSecreto{
+
+opacity:1;
+
+}
+
+/* bola */
+
+#bola{
+
+position:absolute;
+width:60px;
+left:100px;
+top:0;
+
+}
+
+/* tema alternativo ativado pelo botão */
+
+.tema-misterioso{
+
+background: linear-gradient(135deg,#1a1a1a,#000000);
+color:white;
+
+}
+
+.tema-misterioso h1{
+color:#00ffcc;
+}
+
+.tema-misterioso .container{
+background-color:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:10px;
+}
+
+.tema-misterioso #minhaFoto{
+border:3px solid #00ffcc;
+}
